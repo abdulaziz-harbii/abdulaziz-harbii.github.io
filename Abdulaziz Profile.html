@@ -1,0 +1,480 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>عبدالعزيز حربي</title>
+<meta name="description" content="خريج دبلوم شبكات الحاسب، أبحث عن فرصة في الدعم الفني وتشغيل الشبكات.">
+<meta name="theme-color" content="#0B0A14">
+<script>(function(){var d=document.documentElement;d.classList.add("js");var h=location.hash;if(!h||h==="#"||h==="#welcome")d.classList.add("is-welcome")})();</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Arabic:wght@400;500;700&display=swap" media="print" onload="this.media='all'">
+<style>
+:root{--bg:#F5F3FF;--text:#1B1633;--muted:#5E5A7A;--accent:#6D28D9;--accent-ink:#FFFFFF;--panel:#FFFFFF;--line:#D9D2F2;--navbg:rgba(245,243,255,.94);--grid:rgba(109,40,217,.06)}
+:root[data-theme="dark"]{--bg:#0B0A14;--text:#EDEBFA;--muted:#A19EBD;--accent:#A78BFA;--accent-ink:#140F2B;--panel:#151228;--line:#2C2552;--navbg:rgba(11,10,20,.94);--grid:rgba(167,139,250,.07)}
+*{box-sizing:border-box}
+body{margin:0;min-height:100vh;min-height:100dvh;-webkit-tap-highlight-color:transparent;background-color:var(--bg);color:var(--text);font-family:"IBM Plex Sans Arabic",system-ui,-apple-system,"Segoe UI",Tahoma,sans-serif;font-size:17px;line-height:1.8;-webkit-text-size-adjust:100%;animation:in .5s ease both}
+@keyframes in{from{opacity:0}to{opacity:1}}
+a{color:inherit}
+:focus-visible{outline:3px solid var(--accent);outline-offset:3px;border-radius:8px}
+#net{position:fixed;top:0;left:0;width:100%;height:100%;z-index:0;pointer-events:none}
+.wrap{max-width:900px;margin:0 auto;padding:0 22px;position:relative;z-index:1}
+.bar{display:flex;justify-content:space-between;align-items:center;gap:10px;padding:calc(env(safe-area-inset-top,0px) + 16px) 0 0}
+.bar .set{display:flex;gap:10px}
+.tog{font:inherit;font-size:15px;background:var(--panel);color:var(--text);border:1px solid var(--line);border-radius:999px;padding:6px 16px;min-height:40px;cursor:pointer;text-decoration:none;display:inline-flex;align-items:center}
+.tog:hover{border-color:var(--accent)}
+header{padding:54px 0 34px}
+h1{font-size:clamp(34px,8vw,54px);line-height:1.2;margin:0 0 8px;font-weight:700}
+.lead{font-size:19px;color:var(--muted);margin:0;max-width:34em}
+.stats{display:flex;flex-wrap:wrap;gap:14px 40px;margin:30px 0 0;padding:0;list-style:none}
+.stats b{display:block;font-size:26px;line-height:1.3}
+.stats span{font-size:15px;color:var(--muted)}
+h2{font-size:25px;margin:44px 0 6px}
+.hint{color:var(--muted);margin:0 0 22px;font-size:16px}
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:16px;padding:0;margin:0;list-style:none}
+.card{width:100%;height:100%;text-align:start;font:inherit;color:inherit;background:var(--panel);border:1px solid var(--line);border-inline-start:4px solid var(--accent);border-radius:14px;padding:22px 22px 18px;cursor:pointer;display:flex;flex-direction:column;gap:8px;transition:border-color .2s,transform .2s}
+.card:hover{border-color:var(--accent);transform:translateY(-3px)}
+.card svg{width:38px;height:38px;stroke:var(--accent);fill:none;stroke-width:1.6;stroke-linecap:round;stroke-linejoin:round}
+.card h3{margin:4px 0 0;font-size:21px}
+.card p{margin:0;color:var(--muted);font-size:16px;line-height:1.7}
+.card .more{margin-top:auto;padding-top:8px;color:var(--accent);font-weight:500;font-size:16px}
+dialog{width:min(640px,calc(100% - 28px));max-height:calc(100% - 40px);border:1px solid var(--line);border-radius:18px;background:var(--panel);color:var(--text);padding:0;font:inherit;overflow:auto}
+dialog::backdrop{background:rgba(5,4,12,.65);}
+dialog[open]{animation:pop .22s ease both}
+@keyframes pop{from{opacity:0;transform:translateY(14px) scale(.98)}to{opacity:1;transform:none}}
+.dh{display:flex;justify-content:space-between;align-items:flex-start;gap:16px;padding:24px 26px 0}
+.dh h3{margin:0;font-size:24px;line-height:1.4}
+.x{font:inherit;font-size:22px;line-height:1;width:44px;height:44px;border-radius:50%;border:1px solid var(--line);background:transparent;color:var(--text);cursor:pointer;flex:none}
+.x:hover{border-color:var(--accent)}
+.db{padding:8px 26px 28px}
+.where{color:var(--muted);font-size:15px;margin:0 0 14px}
+.db h4{margin:22px 0 8px;font-size:17px;color:var(--accent)}
+.db ul{margin:0;padding-inline-start:20px}
+.db li{margin-bottom:6px}
+.chips{display:flex;flex-wrap:wrap;gap:8px;list-style:none;padding:0!important}
+.chips li{border:1px solid var(--line);border-radius:8px;padding:2px 12px;font-size:15px;margin:0}
+footer{padding:50px 0 60px;color:var(--muted);font-size:14px}
+.edu{list-style:none;margin:0;padding:0;position:relative}
+.edu::before{content:"";position:absolute;inset-block:10px;inset-inline-start:6px;width:2px;background:var(--accent);opacity:.5}
+.edu>li{position:relative;padding-inline-start:38px;margin-bottom:26px}
+.edu>li::before{content:"";position:absolute;inset-inline-start:0;top:9px;width:14px;height:14px;border-radius:50%;background:var(--bg);border:3px solid var(--accent)}
+.edu h3{margin:0;font-size:21px;line-height:1.5}
+.edu .u{margin:0;color:var(--muted)}
+.edu .meta{display:flex;flex-wrap:wrap;gap:8px;margin-top:8px}
+.edu .meta span{border:1px solid var(--line);background:var(--panel);border-radius:8px;padding:2px 12px;font-size:15px}
+.edu .meta .on{border-color:var(--accent);color:var(--accent)}
+.sub{font-size:18px;margin:34px 0 10px;font-weight:500}
+.tabs{position:sticky;top:0;z-index:5;display:flex;gap:8px;overflow-x:auto;padding:10px 0;margin:0 0 8px;background:var(--navbg);border-bottom:1px solid var(--line);scrollbar-width:none;-webkit-overflow-scrolling:touch}
+.tabs::-webkit-scrollbar{display:none}
+.tabs a{flex:none;text-decoration:none;font-size:16px;padding:6px 18px;min-height:40px;display:inline-flex;align-items:center;border-radius:999px;border:1px solid var(--line);background:var(--panel)}
+.tabs a:hover{border-color:var(--accent)}
+.tabs a[aria-current="page"]{background:var(--accent);color:var(--accent-ink);border-color:var(--accent);font-weight:500}
+html.js .view{display:none;scroll-margin-top:70px}
+html.js .view.on{display:block;animation:in .35s ease both}
+.edu ul{margin:10px 0 0;padding-inline-start:20px;max-width:40em}
+.edu ul li{margin-bottom:5px;position:static;padding:0}
+.edu ul li::before{display:none}
+.edu .dur{border-color:var(--accent);color:var(--accent)}
+.sk{display:grid;gap:16px}
+.sk>div{border:1px solid var(--line);border-inline-start:4px solid var(--accent);background:var(--panel);border-radius:14px;padding:18px 22px}
+.sk h3{margin:0 0 12px;font-size:19px}
+.chips{display:flex;flex-wrap:wrap;gap:8px;list-style:none;padding:0;margin:0}
+.chips li{border:1px solid var(--line);border-radius:8px;padding:2px 12px;font-size:16px;margin:0}
+.ct{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:14px;margin-top:18px}
+.ct a,.ct button{font:inherit;color:inherit;text-align:start;text-decoration:none;display:flex;flex-direction:column;gap:2px;background:var(--panel);border:1px solid var(--line);border-radius:14px;padding:16px 20px;cursor:pointer;min-height:76px;justify-content:center}
+.ct a:hover,.ct button:hover{border-color:var(--accent)}
+.ct .k{color:var(--muted);font-size:15px}
+.ct .v{font-weight:500;direction:ltr;overflow-wrap:anywhere;text-align:start}
+.cta{display:inline-flex;align-items:center;justify-content:center;min-height:52px;padding:0 30px;border-radius:12px;background:var(--accent);color:var(--accent-ink);text-decoration:none;font-weight:500;font-size:18px;box-shadow:0 10px 36px -12px var(--accent)}
+@media (prefers-reduced-motion:reduce){body,dialog[open]{animation:none}.card{transition:none}html.js .view.on{animation:none}}
+
+.skip{position:absolute;inset-inline-start:-9999px}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+html:not(.js) #welcome{display:none}
+html.is-welcome #site{display:none}
+html.js:not(.is-welcome) #welcome{display:none}
+#welcome{position:relative;z-index:1;min-height:100vh;min-height:100dvh;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;padding:24px}
+.wbar{position:absolute;top:0;inset-inline:0;display:flex;justify-content:flex-end;gap:10px;padding:calc(env(safe-area-inset-top,0px) + 16px) 20px 0}
+.w-hi{font-size:19px;color:var(--muted);margin:0}
+.w-h1{font-size:clamp(44px,12vw,92px);line-height:1.15;margin:10px 0 8px;font-weight:700}
+.w-sub{font-size:clamp(18px,3.6vw,24px);margin:0 0 4px}
+.w-sub2{font-size:clamp(16px,3vw,20px);margin:0 0 22px;color:var(--muted)}
+.w-tags{display:flex;flex-wrap:wrap;gap:10px;justify-content:center;margin:0 0 36px;padding:0;list-style:none}
+.w-tags li{border:1px solid var(--line);background:var(--panel);border-radius:999px;padding:4px 16px;font-size:16px;color:var(--muted)}
+.enter{font:inherit;font-weight:500;font-size:19px;min-height:56px;padding:0 38px;border-radius:14px;border:0;background:var(--accent);color:var(--accent-ink);cursor:pointer;box-shadow:0 10px 40px -10px var(--accent)}
+.w-hint{margin:22px 0 0;font-size:15px;color:var(--muted)}
+.btns{display:flex;flex-wrap:wrap;gap:12px;margin-top:26px}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:48px;padding:0 22px;border-radius:12px;border:1px solid var(--line);background:var(--panel);text-decoration:none;font-weight:500}
+.btn.main{background:var(--accent);color:var(--accent-ink);border-color:var(--accent)}
+.btn:hover{border-color:var(--accent)}
+.net-list{list-style:none;margin:0;padding:0;display:grid;gap:10px}
+.net-list li{padding:10px 14px;border:1px solid var(--line);border-radius:10px;background:var(--bg)}
+.net-list b{display:block;font-weight:500}
+.net-list span{color:var(--muted);font-size:15px}
+form{display:grid;gap:14px;margin-top:8px}
+label{font-weight:500;font-size:16px;display:grid;gap:6px}
+input,textarea{font:inherit;font-size:16px;color:var(--text);background:var(--panel);border:1px solid var(--line);border-radius:12px;padding:12px 14px;width:100%;min-height:48px}
+textarea{min-height:130px;resize:vertical}
+input:focus,textarea:focus{border-color:var(--accent);outline:2px solid var(--accent)}
+.send{font:inherit;font-weight:500;font-size:18px;min-height:52px;border:0;border-radius:12px;background:var(--accent);color:var(--accent-ink);cursor:pointer;padding:0 28px;justify-self:start}
+.send[disabled]{opacity:.6}
+.msg{margin:0;min-height:1.6em;font-size:16px}
+.msg.ok{color:var(--accent)}
+.box{border:1px solid var(--line);background:var(--panel);border-radius:16px;padding:20px 22px;margin-top:26px}
+.box h3{margin:0 0 4px;font-size:20px}
+dialog:not([open]){display:none}
+</style>
+</head>
+<body>
+<canvas id="net" aria-hidden="true"></canvas>
+
+<div id="welcome">
+  <div class="wbar">
+    <button class="tog js-theme" type="button">الوضع الفاتح</button>
+    <button class="tog js-lang" type="button" lang="en" dir="ltr">English</button>
+  </div>
+  <p class="w-hi" data-ar="أهلاً بك" data-en="Welcome">أهلاً بك</p>
+  <h1 class="w-h1" data-ar="عبدالعزيز حربي" data-en="Abdulaziz Harbi">عبدالعزيز حربي</h1>
+  <p class="w-sub" data-ar="خريج دبلوم شبكات الحاسب" data-en="Computer Networks graduate">خريج دبلوم شبكات الحاسب</p>
+  <p class="w-sub2" data-ar="طالب علوم الحاسب (مستمر)" data-en="Computer Science student (in progress)">طالب علوم الحاسب (مستمر)</p>
+  <ul class="w-tags">
+    <li data-ar="شبكات الحاسب" data-en="Computer networks">شبكات الحاسب</li>
+    <li data-ar="الدعم الفني" data-en="Technical support">الدعم الفني</li>
+    <li data-ar="أنظمة ERP" data-en="ERP systems">أنظمة ERP</li>
+  </ul>
+  <button class="enter" id="enter" type="button" data-ar="ادخل إلى موقعي" data-en="Enter my site">ادخل إلى موقعي</button>
+  <p class="w-hint" data-ar="المس الشاشة وشوف الشبكة تتفاعل معك" data-en="Touch the screen and watch the network respond">المس الشاشة وشوف الشبكة تتفاعل معك</p>
+</div>
+
+<div class="wrap" id="site">
+  <div class="bar">
+    <a class="tog" id="back" href="#welcome" data-ar="رجوع" data-en="Back">رجوع</a>
+    <div class="set">
+      <button class="tog js-theme" type="button">الوضع الفاتح</button>
+      <button class="tog js-lang" type="button" lang="en" dir="ltr">English</button>
+    </div>
+  </div>
+
+  <header>
+    <h1 data-ar="عبدالعزيز حربي" data-en="Abdulaziz Harbi">عبدالعزيز حربي</h1>
+    <p class="lead" data-ar="خريج دبلوم شبكات الحاسب، طالب علوم الحاسب (مستمر). أبحث عن فرصة في الدعم الفني وتشغيل الشبكات." data-en="Computer Networks graduate, Computer Science student (in progress), looking for an opportunity in technical support and network operations.">خريج دبلوم شبكات الحاسب، طالب علوم الحاسب (مستمر). أبحث عن فرصة في الدعم الفني وتشغيل الشبكات.</p>
+    <div class="btns">
+      <a class="btn main" href="Abdulaziz-Harbi-CV.pdf" download data-ar="تنزيل سيرتي الذاتية (PDF)" data-en="Download my CV (PDF)">تنزيل سيرتي الذاتية (PDF)</a>
+      <a class="btn" href="#contact" data-go="contact" data-ar="تواصل معي" data-en="Contact me">تواصل معي</a>
+    </div>
+    <ul class="stats">
+      <li><b>4.01 / 5</b><span data-ar="المعدل في الدبلوم" data-en="Diploma GPA">المعدل في الدبلوم</span></li>
+      <li><b>9</b><span data-ar="أشهر خبرة عملية" data-en="Months of experience">أشهر خبرة عملية</span></li>
+      <li><b>2</b><span data-ar="جهات تدريب وعمل" data-en="Places trained and worked">جهات تدريب وعمل</span></li>
+    </ul>
+  </header>
+
+  <nav class="tabs" id="tabs" aria-label="الأقسام">
+    <a href="#fields" data-ar="المجالات" data-en="Fields">المجالات</a>
+    <a href="#experience" data-ar="الخبرة" data-en="Experience">الخبرة</a>
+    <a href="#education" data-ar="التعليم" data-en="Education">التعليم</a>
+    <a href="#skills" data-ar="المهارات" data-en="Skills">المهارات</a>
+    <a href="#contact" data-ar="التواصل" data-en="Contact">التواصل</a>
+  </nav>
+
+  <section class="view" id="fields">
+    <h2 data-ar="مجالاتي" data-en="My fields">مجالاتي</h2>
+    <p class="hint" data-ar="اضغط على أي بطاقة لعرض التفاصيل." data-en="Tap any card to see the details.">اضغط على أي بطاقة لعرض التفاصيل.</p>
+    <ul class="cards" id="cards"></ul>
+  </section>
+
+  <section class="view" id="experience">
+    <h2 data-ar="الخبرة العملية" data-en="Work experience">الخبرة العملية</h2>
+    <ol class="edu">
+      <li>
+        <h3 data-ar="أخصائي إدخال ومعالجة البيانات" data-en="Data Entry and Processing Specialist">أخصائي إدخال ومعالجة البيانات</h3>
+        <p class="u" data-ar="الشركة السعودية للخطوط الحديدية (سار)" data-en="Saudi Railway Company (SAR)">الشركة السعودية للخطوط الحديدية (سار)</p>
+        <div class="meta"><span data-ar="يونيو – ديسمبر 2026" data-en="Jun – Dec 2026">يونيو – ديسمبر 2026</span><span class="dur" data-ar="6 أشهر" data-en="6 months">6 أشهر</span></div>
+        <ul>
+          <li data-ar="إعداد تقارير يومية للحضور والانصراف." data-en="Prepared daily attendance reports.">إعداد تقارير يومية للحضور والانصراف.</li>
+          <li data-ar="إعداد تقارير يومية لأعمال صيانة العربات، تشمل دخولها وخروجها." data-en="Prepared daily reports on railcar maintenance, including cars entering and leaving maintenance.">إعداد تقارير يومية لأعمال صيانة العربات، تشمل دخولها وخروجها.</li>
+          <li data-ar="إنشاء أوامر العمل (Work Orders) في IBM Maximo: طلب قطع الغيار اللازمة، وفصل العجلات، وإدخال تواريخ وأوقات الصيانة، ثم إرسالها إلى القادة للتأكيد." data-en="Created work orders in IBM Maximo: requested the spare parts needed, recorded wheel removal, entered maintenance dates and times, and sent each order to the team leaders for confirmation.">إنشاء أوامر العمل (Work Orders) في IBM Maximo: طلب قطع الغيار اللازمة، وفصل العجلات، وإدخال تواريخ وأوقات الصيانة، ثم إرسالها إلى القادة للتأكيد.</li>
+          <li data-ar="معالجة البيانات والتحقق من دقتها في أنظمة ERP." data-en="Processed data and checked its accuracy in ERP systems.">معالجة البيانات والتحقق من دقتها في أنظمة ERP.</li>
+          <li data-ar="رفع تحديثات أسبوعية." data-en="Sent weekly updates.">رفع تحديثات أسبوعية.</li>
+          <li data-ar="التعامل مع الأزمات باحترافية ومساندة الفرق." data-en="Handled crises professionally and supported the teams.">التعامل مع الأزمات باحترافية ومساندة الفرق.</li>
+        </ul>
+      </li>
+      <li>
+        <h3 data-ar="مساعد مهندس شبكات (تدريب)" data-en="Assistant Network Engineer (training)">مساعد مهندس شبكات (تدريب)</h3>
+        <p class="u" data-ar="عمادة تقنية المعلومات والاتصالات، جامعة الإمام عبدالرحمن بن فيصل" data-en="Deanship of Information and Communication Technology, Imam Abdulrahman Bin Faisal University">عمادة تقنية المعلومات والاتصالات، جامعة الإمام عبدالرحمن بن فيصل</p>
+        <div class="meta"><span data-ar="يونيو – أغسطس 2025" data-en="Jun – Aug 2025">يونيو – أغسطس 2025</span><span class="dur" data-ar="3 أشهر" data-en="3 months">3 أشهر</span></div>
+        <ul>
+          <li data-ar="المساعدة في مراقبة وصيانة شبكات الجامعة." data-en="Helped monitor and maintain the university network.">المساعدة في مراقبة وصيانة شبكات الجامعة.</li>
+          <li data-ar="دعم إعداد وإدارة المبدلات (Switches) والموجهات (Routers)." data-en="Supported configuration and management of switches and routers.">دعم إعداد وإدارة المبدلات (Switches) والموجهات (Routers).</li>
+          <li data-ar="استكشاف أعطال الشبكة ومعالجة مشاكل الاتصال." data-en="Troubleshot network faults and connectivity issues.">استكشاف أعطال الشبكة ومعالجة مشاكل الاتصال.</li>
+          <li data-ar="تقديم الدعم الفني للمستخدمين وإدارات الجامعة." data-en="Gave technical support to users and university departments.">تقديم الدعم الفني للمستخدمين وإدارات الجامعة.</li>
+          <li data-ar="تحديث وثائق الشبكة وسجلات الدعم الفني." data-en="Kept network documentation and support logs up to date.">تحديث وثائق الشبكة وسجلات الدعم الفني.</li>
+          <li data-ar="المشاركة في الصيانة الدورية ومتابعة أداء الشبكة." data-en="Took part in routine maintenance and performance monitoring.">المشاركة في الصيانة الدورية ومتابعة أداء الشبكة.</li>
+        </ul>
+      </li>
+    </ol>
+  </section>
+
+  <section class="view" id="education">
+    <h2 data-ar="المؤهلات الدراسية" data-en="Education">المؤهلات الدراسية</h2>
+    <ol class="edu">
+      <li>
+        <h3 data-ar="بكالوريوس علوم الحاسب" data-en="Bachelor of Computer Science">بكالوريوس علوم الحاسب</h3>
+        <p class="u" data-ar="جامعة الأمير مساعد بن عبدالرحمن" data-en="Prince Musaed bin Abdulrahman University">جامعة الأمير مساعد بن عبدالرحمن</p>
+        <div class="meta"><span data-ar="يونيو 2026 – الآن" data-en="Jun 2026 – present">يونيو 2026 – الآن</span><span class="on" data-ar="مستمر" data-en="In progress">مستمر</span></div>
+      </li>
+      <li>
+        <h3 data-ar="دبلوم شبكات الحاسب" data-en="Diploma in Computer Networks">دبلوم شبكات الحاسب</h3>
+        <p class="u" data-ar="الكلية التقنية بالدمام" data-en="Dammam Technical College">الكلية التقنية بالدمام</p>
+        <div class="meta"><span data-ar="2023 – يناير 2026" data-en="2023 – Jan 2026">2023 – يناير 2026</span><span data-ar="المعدل التراكمي 4.01 من 5" data-en="GPA 4.01 out of 5">المعدل التراكمي 4.01 من 5</span></div>
+      </li>
+    </ol>
+    <div class="sub" data-ar="الشهادات" data-en="Certifications">الشهادات</div>
+    <ol class="edu">
+      <li>
+        <h3 data-ar="إدخال البيانات ومعالجة النصوص" data-en="Data Entry and Word Processing">إدخال البيانات ومعالجة النصوص</h3>
+        <div class="meta"><span data-ar="مدة الدراسة 6 أشهر" data-en="6 months">مدة الدراسة 6 أشهر</span></div>
+      </li>
+    </ol>
+  </section>
+
+  <section class="view" id="skills">
+    <h2 data-ar="المهارات" data-en="Skills">المهارات</h2>
+    <div class="sk">
+      <div><h3 data-ar="الشبكات" data-en="Networking">الشبكات</h3><ul class="net-list"><li><b data-ar="مراقبة الشبكات ومتابعة أدائها" data-en="Monitoring networks and tracking their performance">مراقبة الشبكات ومتابعة أدائها</b><span data-ar="نتابع حالة الشبكة والأداء ونكتشف المشكلة قبل ما تكبر." data-en="Watching network health and performance, and spotting problems early.">نتابع حالة الشبكة والأداء ونكتشف المشكلة قبل ما تكبر.</span></li><li><b data-ar="إعداد وإدارة المبدلات والموجهات" data-en="Setting up and managing switches and routers">إعداد وإدارة المبدلات والموجهات</b><span data-ar="دعم إعداد أجهزة Switches وRouters وإدارتها." data-en="Supporting the configuration and management of switches and routers.">دعم إعداد أجهزة Switches وRouters وإدارتها.</span></li><li><b data-ar="استكشاف أعطال الشبكة" data-en="Network troubleshooting">استكشاف أعطال الشبكة</b><span data-ar="تحديد سبب مشاكل الاتصال ومعالجتها." data-en="Finding the cause of connectivity problems and fixing them.">تحديد سبب مشاكل الاتصال ومعالجتها.</span></li><li><b data-ar="أساسيات أمن الشبكات" data-en="Network security fundamentals">أساسيات أمن الشبكات</b><span data-ar="فهم أساسيات حماية الشبكات." data-en="Understanding the basics of protecting networks.">فهم أساسيات حماية الشبكات.</span></li><li><b data-ar="توثيق الشبكات وسجلات الدعم" data-en="Network documentation and support logs">توثيق الشبكات وسجلات الدعم</b><span data-ar="إعداد وتحديث وثائق الشبكة وسجلات الدعم الفني." data-en="Preparing and updating network documents and technical support logs.">إعداد وتحديث وثائق الشبكة وسجلات الدعم الفني.</span></li><li><b data-ar="الصيانة الدورية للشبكات" data-en="Routine network maintenance">الصيانة الدورية للشبكات</b><span data-ar="المشاركة في أعمال الصيانة الدورية للبنية التحتية." data-en="Taking part in routine maintenance of the network infrastructure.">المشاركة في أعمال الصيانة الدورية للبنية التحتية.</span></li></ul></div>
+      <div><h3 data-ar="الدعم الفني والأنظمة" data-en="Support and systems">الدعم الفني والأنظمة</h3><ul class="chips"><li data-ar="الدعم الفني" data-en="Technical support">الدعم الفني</li><li data-ar="دعم مكاتب المساعدة" data-en="Help desk">دعم مكاتب المساعدة</li><li data-ar="استكشاف الأعطال التقنية وإصلاحها" data-en="Technical troubleshooting and repair">استكشاف الأعطال التقنية وإصلاحها</li><li data-ar="إدارة الأنظمة" data-en="System administration">إدارة الأنظمة</li></ul></div>
+      <div><h3 data-ar="الأنظمة المؤسسية والبيانات" data-en="Enterprise systems and data">الأنظمة المؤسسية والبيانات</h3><ul class="chips"><li>IBM Maximo</li><li data-ar="أنظمة ERP" data-en="ERP systems">أنظمة ERP</li><li>Microsoft Office</li><li data-ar="إدارة البيانات" data-en="Data management">إدارة البيانات</li><li data-ar="التوثيق الفني" data-en="Technical documentation">التوثيق الفني</li></ul></div>
+      <div><h3 data-ar="مهارات شخصية" data-en="Personal skills">مهارات شخصية</h3><ul class="chips"><li data-ar="حل المشكلات" data-en="Problem solving">حل المشكلات</li><li data-ar="العمل الجماعي والتواصل الفعال" data-en="Teamwork and effective communication">العمل الجماعي والتواصل الفعال</li></ul></div>
+      <div><h3 data-ar="اللغات" data-en="Languages">اللغات</h3><ul class="chips"><li data-ar="العربية" data-en="Arabic">العربية</li><li data-ar="الإنجليزية" data-en="English">الإنجليزية</li></ul></div>
+    </div>
+  </section>
+
+  <section class="view" id="contact">
+    <h2 data-ar="التواصل" data-en="Contact">التواصل</h2>
+    <p class="hint" data-ar="أبحث عن فرصة في الدعم الفني وتشغيل الشبكات. يسعدني التواصل معك." data-en="I am looking for an opportunity in technical support and network operations. I would be glad to hear from you.">أبحث عن فرصة في الدعم الفني وتشغيل الشبكات. يسعدني التواصل معك.</p>
+    <div class="btns" style="margin-top:0">
+      <a class="cta" href="mailto:alhrbybdalzyz399@gmail.com?subject=%D9%81%D8%B1%D8%B5%D8%A9%20%D9%88%D8%B8%D9%8A%D9%81%D9%8A%D8%A9" data-ar="تواصل معي بشأن فرصة وظيفية" data-en="Contact me about a job">تواصل معي بشأن فرصة وظيفية</a>
+      <a class="btn" href="Abdulaziz-Harbi-CV.pdf" download data-ar="تنزيل سيرتي الذاتية (PDF)" data-en="Download my CV (PDF)">تنزيل سيرتي الذاتية (PDF)</a>
+    </div>
+    <div class="ct">
+      <a href="mailto:alhrbybdalzyz399@gmail.com"><span class="k" data-ar="البريد الإلكتروني" data-en="Email">البريد الإلكتروني</span><span class="v">alhrbybdalzyz399@gmail.com</span></a>
+      <a href="tel:+966555730984"><span class="k" data-ar="اتصال" data-en="Call">اتصال</span><span class="v">+966 55 573 0984</span></a>
+      <a href="sms:+966555730984"><span class="k" data-ar="رسالة نصية" data-en="Text message">رسالة نصية</span><span class="v">+966 55 573 0984</span></a>
+      <a href="https://wa.me/966555730984" target="_blank" rel="noopener"><span class="k" data-ar="واتساب" data-en="WhatsApp">واتساب</span><span class="v">+966 55 573 0984</span></a>
+      <a href="https://www.linkedin.com/in/عبدالعزيز-حربي-4b47a3236" target="_blank" rel="noopener"><span class="k">LinkedIn</span><span class="v">Abdulaziz Harbi</span></a>
+      <a href="Abdulaziz-Harbi-CV.pdf" target="_blank" rel="noopener"><span class="k" data-ar="السيرة الذاتية" data-en="CV">السيرة الذاتية</span><span class="v" data-ar="عرض الملف PDF" data-en="View the PDF">عرض الملف PDF</span></a>
+    </div>
+    <div class="box">
+      <h3 data-ar="أرسل لي رسالة" data-en="Send me a message">أرسل لي رسالة</h3>
+      <p class="hint" style="margin:0 0 14px" data-ar="اكتب رسالتك من هنا وتوصلني مباشرة." data-en="Write your message here and it reaches me directly.">اكتب رسالتك من هنا وتوصلني مباشرة.</p>
+      <form id="cf" novalidate>
+        <label><span data-ar="الاسم" data-en="Name">الاسم</span><input id="f-name" name="name" autocomplete="name" required></label>
+        <label><span data-ar="بريدك أو رقم جوالك" data-en="Your email or phone number">بريدك أو رقم جوالك</span><input id="f-contact" name="contact" autocomplete="email" required></label>
+        <label><span data-ar="الرسالة" data-en="Message">الرسالة</span><textarea id="f-msg" name="message" required></textarea></label>
+        <input class="sr" type="text" name="botcheck" id="f-bot" tabindex="-1" autocomplete="off" aria-hidden="true">
+        <button class="send" id="send" type="submit" data-ar="إرسال الرسالة" data-en="Send message">إرسال الرسالة</button>
+        <p class="msg" id="cfmsg" role="status" aria-live="polite"></p>
+      </form>
+    </div>
+  </section>
+
+  <footer data-ar="عبدالعزيز محمد حربي" data-en="Abdulaziz Mohammed Harbi">عبدالعزيز محمد حربي</footer>
+</div>
+
+<dialog id="dlg" aria-labelledby="dt">
+  <div class="dh"><h3 id="dt"></h3><button class="x" id="close" type="button" aria-label="إغلاق">×</button></div>
+  <div class="db" id="dbody"></div>
+</dialog>
+
+<!-- مكان عداد الزيارات: نضيف هنا سطر السكربت لاحقاً -->
+
+<script>
+(function(){
+  var root=document.documentElement,store={};
+  function get(k){try{return localStorage.getItem(k)}catch(e){return store[k]||null}}
+  function set(k,v){try{localStorage.setItem(k,v)}catch(e){store[k]=v}}
+  var lang=get("lang")||"ar",theme=get("theme")||"dark",openId=null;
+  var EMAIL="alhrbybdalzyz399@gmail.com";
+  /* لإرسال الرسائل من داخل الموقع: ضع مفتاح Web3Forms هنا (مجاني من web3forms.com) */
+  var WEB3FORMS_KEY="";
+  var dlg=document.getElementById("dlg"),dt=document.getElementById("dt"),dbody=document.getElementById("dbody"),closeBtn=document.getElementById("close");
+  var L={ar:{where:"أين",did:"وش سويت",skills:"المهارات",more:"اعرف أكثر",close:"إغلاق",sending:"جاري الإرسال...",sent:"وصلت رسالتك، شكراً لك. بتواصل معك قريباً.",fail:"ما قدرت أرسل الرسالة. جرّب البريد الإلكتروني مباشرة.",need:"عبّ الاسم وطريقة التواصل والرسالة.",mail:"فتحنا تطبيق البريد برسالة جاهزة، اضغط إرسال هناك.",copied:"تم النسخ"},
+        en:{where:"Where",did:"What I did",skills:"Skills",more:"Learn more",close:"Close",sending:"Sending...",sent:"Your message arrived, thank you. I will get back to you soon.",fail:"The message could not be sent. Please try email directly.",need:"Please fill in your name, a way to reach you, and a message.",mail:"Your mail app opened with a ready message. Press send there.",copied:"Copied"}};
+  var svg={
+    net:'<svg viewBox="0 0 40 40"><circle cx="20" cy="9" r="4"/><circle cx="8" cy="30" r="4"/><circle cx="32" cy="30" r="4"/><path d="M18 12.5 10 26.5M22 12.5l8 14M12 30h16"/></svg>',
+    sup:'<svg viewBox="0 0 40 40"><path d="M8 24v-4a12 12 0 0 1 24 0v4"/><rect x="5" y="22" width="6" height="10" rx="2"/><rect x="29" y="22" width="6" height="10" rx="2"/><path d="M32 32c0 3-3 4-8 4"/></svg>',
+    erp:'<svg viewBox="0 0 40 40"><ellipse cx="20" cy="10" rx="11" ry="4.5"/><path d="M9 10v10c0 2.5 5 4.5 11 4.5s11-2 11-4.5V10M9 20v10c0 2.5 5 4.5 11 4.5s11-2 11-4.5V20"/></svg>'
+  };
+
+  var fields=[
+    {id:"net",icon:"net",
+     t:{ar:"شبكات الحاسب",en:"Computer networks"},
+     s:{ar:"مراقبة الشبكات وإعداد المبدلات والموجهات وحل أعطال الاتصال.",en:"Network monitoring, switch and router setup, and fixing connectivity faults."},
+     w:{ar:"تدريب مساعد مهندس شبكات، عمادة تقنية المعلومات والاتصالات، جامعة الإمام عبدالرحمن بن فيصل، يونيو – أغسطس 2025. ودبلوم شبكات الحاسب من الكلية التقنية بالدمام.",en:"Assistant Network Engineer training, Deanship of ICT, Imam Abdulrahman Bin Faisal University, Jun – Aug 2025. Also a Diploma in Computer Networks from Dammam Technical College."},
+     d:{ar:["المساعدة في مراقبة وصيانة شبكات الجامعة.","دعم إعداد وإدارة المبدلات (Switches) والموجهات (Routers).","استكشاف أعطال الشبكة ومعالجة مشاكل الاتصال.","المشاركة في الصيانة الدورية ومتابعة أداء الشبكة.","تحديث وثائق الشبكة."],en:["Helped monitor and maintain the university network.","Supported configuration and management of switches and routers.","Troubleshot network faults and connectivity issues.","Took part in routine maintenance and performance monitoring.","Kept network documentation up to date."]},
+     k:{ar:["استكشاف أعطال الشبكات","أساسيات أمن الشبكات","التوثيق الفني"],en:["Network troubleshooting","Network security fundamentals","Technical documentation"]}},
+    {id:"sup",icon:"sup",
+     t:{ar:"الدعم الفني",en:"Technical support"},
+     s:{ar:"مساعدة المستخدمين والإدارات وتوثيق الحالات في سجلات الدعم.",en:"Helping users and departments, and recording cases in support logs."},
+     w:{ar:"تدريب في عمادة تقنية المعلومات والاتصالات، جامعة الإمام عبدالرحمن بن فيصل، 2025.",en:"Training at the Deanship of ICT, Imam Abdulrahman Bin Faisal University, 2025."},
+     d:{ar:["تقديم الدعم الفني للمستخدمين وإدارات الجامعة المختلفة.","حل مشاكل الاتصال التي تواجه المستخدمين.","إعداد وتحديث سجلات الدعم الفني."],en:["Gave technical support to users and university departments.","Resolved connectivity problems users faced.","Prepared and updated technical support logs."]},
+     k:{ar:["الدعم الفني","دعم مكاتب المساعدة","إدارة الأنظمة","حل المشكلات"],en:["Technical support","Help desk","System administration","Problem solving"]}},
+    {id:"erp",icon:"erp",
+     t:{ar:"أنظمة ERP وإدارة البيانات",en:"ERP systems and data management"},
+     s:{ar:"أوامر العمل وتقارير الصيانة اليومية في IBM Maximo وأنظمة ERP.",en:"Work orders and daily maintenance reports in IBM Maximo and ERP systems."},
+     w:{ar:"أخصائي إدخال ومعالجة البيانات، الشركة السعودية للخطوط الحديدية (سار)، يونيو – ديسمبر 2026.",en:"Data Entry and Processing Specialist, Saudi Railway Company (SAR), Jun – Dec 2026."},
+     d:{ar:["إعداد تقارير يومية للحضور والانصراف.","إعداد تقارير يومية لأعمال صيانة العربات، تشمل دخولها وخروجها.","إنشاء أوامر العمل (Work Orders) في IBM Maximo: طلب قطع الغيار اللازمة، وفصل العجلات، وإدخال تواريخ وأوقات الصيانة، ثم إرسالها إلى القادة للتأكيد.","معالجة البيانات والتحقق من دقتها في أنظمة ERP.","رفع تحديثات أسبوعية.","التعامل مع الأزمات باحترافية ومساندة الفرق."],en:["Prepared daily attendance reports.","Prepared daily reports on railcar maintenance, including cars entering and leaving maintenance.","Created work orders in IBM Maximo: requested the spare parts needed, recorded wheel removal, entered maintenance dates and times, and sent each order to the team leaders for confirmation.","Processed data and checked its accuracy in ERP systems.","Sent weekly updates.","Handled crises professionally and supported the teams."]},
+     k:{ar:["IBM Maximo","أنظمة ERP","Microsoft Office","إدارة البيانات"],en:["IBM Maximo","ERP systems","Microsoft Office","Data management"]}}
+  ];
+
+  function render(){
+    var h="";
+    fields.forEach(function(f){
+      h+='<li><button class="card" type="button" data-id="'+f.id+'">'+svg[f.icon]+'<h3>'+f.t[lang]+'</h3><p>'+f.s[lang]+'</p><span class="more">'+L[lang].more+'</span></button></li>';
+    });
+    document.getElementById("cards").innerHTML=h;
+  }
+  function fill(f){
+    var l=L[lang];
+    dt.textContent=f.t[lang];
+    dbody.innerHTML='<h4>'+l.where+'</h4><p class="where" style="margin:0">'+f.w[lang]+'</p><h4>'+l.did+'</h4><ul>'+f.d[lang].map(function(x){return"<li>"+x+"</li>"}).join("")+'</ul><h4>'+l.skills+'</h4><ul class="chips">'+f.k[lang].map(function(x){return"<li>"+x+"</li>"}).join("")+'</ul>';
+    closeBtn.setAttribute("aria-label",l.close);
+  }
+  var phs=[["f-name",{ar:"اسمك",en:"Your name"}],["f-contact",{ar:"example@mail.com أو 05xxxxxxxx",en:"example@mail.com or 05xxxxxxxx"}],["f-msg",{ar:"اكتب رسالتك",en:"Write your message"}]];
+  function apply(){
+    root.lang=lang;root.dir=lang==="ar"?"rtl":"ltr";root.setAttribute("data-theme",theme);
+    document.querySelectorAll("[data-"+lang+"]").forEach(function(el){el.textContent=el.getAttribute("data-"+lang)});
+    document.title=lang==="ar"?"عبدالعزيز حربي":"Abdulaziz Harbi";
+    var dark=theme==="dark";
+    document.querySelectorAll(".js-lang").forEach(function(b){b.textContent=lang==="ar"?"English":"العربية";b.lang=lang==="ar"?"en":"ar";b.dir=lang==="ar"?"ltr":"rtl"});
+    document.querySelectorAll(".js-theme").forEach(function(b){b.textContent=lang==="ar"?(dark?"الوضع الفاتح":"الوضع الداكن"):(dark?"Light mode":"Dark mode")});
+    phs.forEach(function(p){var e=document.getElementById(p[0]);if(e)e.placeholder=p[1][lang]});
+    render();readColors();
+    if(openId){var f=fields.filter(function(x){return x.id===openId})[0];if(f)fill(f)}
+  }
+  document.querySelectorAll(".js-lang").forEach(function(b){b.addEventListener("click",function(){lang=lang==="ar"?"en":"ar";set("lang",lang);apply()})});
+  document.querySelectorAll(".js-theme").forEach(function(b){b.addEventListener("click",function(){theme=theme==="dark"?"light":"dark";set("theme",theme);apply()})});
+
+  /* النافذة */
+  document.getElementById("cards").addEventListener("click",function(e){
+    var b=e.target.closest(".card");if(!b)return;
+    openId=b.getAttribute("data-id");fill(fields.filter(function(x){return x.id===openId})[0]);
+    if(typeof dlg.showModal==="function")dlg.showModal();else dlg.setAttribute("open","");
+  });
+  function closeDlg(){if(typeof dlg.close==="function")dlg.close();else dlg.removeAttribute("open");openId=null}
+  closeBtn.addEventListener("click",closeDlg);
+  dlg.addEventListener("click",function(e){if(e.target===dlg)closeDlg()});
+  dlg.addEventListener("close",function(){openId=null});
+
+  /* التنقل بين الصفحة الترحيبية والأقسام */
+  var ids=["fields","experience","education","skills","contact"],tabs=document.querySelectorAll("#tabs a");
+  function show(hash){
+    var id=(hash||"").replace("#","");
+    if(!id||id==="welcome"){root.classList.add("is-welcome");window.scrollTo(0,0);return}
+    if(ids.indexOf(id)<0)id="fields";
+    root.classList.remove("is-welcome");
+    ids.forEach(function(s){document.getElementById(s).classList.toggle("on",s===id)});
+    tabs.forEach(function(a){if(a.getAttribute("href")==="#"+id)a.setAttribute("aria-current","page");else a.removeAttribute("aria-current")});
+  }
+  function go(id,push){
+    try{history[push?"pushState":"replaceState"](null,"","#"+id)}catch(e){}
+    show("#"+id);
+  }
+  document.getElementById("enter").addEventListener("click",function(){go("fields",true);window.scrollTo(0,0)});
+  document.getElementById("back").addEventListener("click",function(e){e.preventDefault();go("welcome",true)});
+  tabs.forEach(function(a){a.addEventListener("click",function(e){
+    e.preventDefault();var id=a.getAttribute("href").slice(1);go(id,false);
+    document.getElementById(id).scrollIntoView({block:"start"});
+  })});
+  document.querySelectorAll("[data-go]").forEach(function(a){a.addEventListener("click",function(e){
+    e.preventDefault();var id=a.getAttribute("data-go");go(id,false);document.getElementById(id).scrollIntoView({block:"start"});
+  })});
+  window.addEventListener("popstate",function(){show(location.hash)});
+  window.addEventListener("hashchange",function(){show(location.hash)});
+
+  /* نموذج التواصل */
+  var form=document.getElementById("cf"),msg=document.getElementById("cfmsg"),sendBtn=document.getElementById("send");
+  function say(t,ok){msg.textContent=t;msg.className="msg"+(ok?" ok":"")}
+  form.addEventListener("submit",function(e){
+    e.preventDefault();
+    var name=document.getElementById("f-name").value.trim(),contact=document.getElementById("f-contact").value.trim(),text=document.getElementById("f-msg").value.trim();
+    if(document.getElementById("f-bot").value)return;
+    if(!name||!contact||!text){say(L[lang].need,false);return}
+    var subject=(lang==="ar"?"رسالة من الموقع: ":"Message from the website: ")+name;
+    var body=text+"\n\n"+name+"\n"+contact;
+    if(!WEB3FORMS_KEY){
+      say(L[lang].mail,true);
+      window.location.href="mailto:"+EMAIL+"?subject="+encodeURIComponent(subject)+"&body="+encodeURIComponent(body);
+      return;
+    }
+    sendBtn.disabled=true;say(L[lang].sending,false);
+    var payload={access_key:WEB3FORMS_KEY,subject:subject,from_name:name,name:name,message:text+"\n\n"+contact};
+    if(contact.indexOf("@")>0)payload.email=contact;
+    fetch("https://api.web3forms.com/submit",{method:"POST",headers:{"Content-Type":"application/json",Accept:"application/json"},body:JSON.stringify(payload)})
+      .then(function(r){return r.json()})
+      .then(function(j){sendBtn.disabled=false;if(j&&j.success){say(L[lang].sent,true);form.reset()}else say(L[lang].fail,false)})
+      .catch(function(){sendBtn.disabled=false;say(L[lang].fail,false)});
+  });
+
+  /* الشبكة المتحركة */
+  var cv=document.getElementById("net"),ctx=cv.getContext("2d");
+  var reduce=window.matchMedia&&matchMedia("(prefers-reduced-motion: reduce)").matches;
+  var W=0,H=0,nodes=[],packets=[],ptr={x:0,y:0,on:false},LINK=130,last=0,spawnAt=0,accent="#A78BFA",gridC="rgba(167,139,250,.07)";
+  function readColors(){var cs=getComputedStyle(root);accent=cs.getPropertyValue("--accent").trim()||accent;gridC=cs.getPropertyValue("--grid").trim()||gridC}
+  function rnd(a,b){return a+Math.random()*(b-a)}
+  function resize(){
+    var dpr=Math.min(window.devicePixelRatio||1,1.5);W=window.innerWidth;H=window.innerHeight;
+    cv.width=Math.round(W*dpr);cv.height=Math.round(H*dpr);ctx.setTransform(dpr,0,0,dpr,0,0);LINK=W<600?95:125;
+    var n=W<600?30:Math.min(60,Math.round(W*H/18000));nodes=[];
+    for(var i=0;i<n;i++)nodes.push({x:rnd(0,W),y:rnd(0,H),vx:rnd(-.18,.18),vy:rnd(-.18,.18),r:rnd(1.5,2.5)});
+    draw(0);
+  }
+  function sendPacket(){
+    var a=nodes[Math.floor(Math.random()*nodes.length)];if(!a)return;var nb=[];
+    nodes.forEach(function(b){var dx=a.x-b.x,dy=a.y-b.y;if(b!==a&&dx*dx+dy*dy<LINK*LINK)nb.push(b)});
+    if(nb.length&&packets.length<6)packets.push({a:a,b:nb[Math.floor(Math.random()*nb.length)],t:0});
+  }
+  function draw(dt){
+    ctx.clearRect(0,0,W,H);ctx.globalAlpha=1;ctx.strokeStyle=gridC;ctx.lineWidth=1;ctx.beginPath();
+    for(var x=0;x<=W;x+=54){ctx.moveTo(x+.5,0);ctx.lineTo(x+.5,H)}
+    for(var y=0;y<=H;y+=54){ctx.moveTo(0,y+.5);ctx.lineTo(W,y+.5)}
+    ctx.stroke();
+    var i,j,a,b,dx,dy,d;
+    if(!reduce)nodes.forEach(function(a){
+      a.x+=a.vx*dt*.06;a.y+=a.vy*dt*.06;
+      if(a.x<-20)a.x=W+20;else if(a.x>W+20)a.x=-20;if(a.y<-20)a.y=H+20;else if(a.y>H+20)a.y=-20;
+      if(ptr.on){var ex=ptr.x-a.x,ey=ptr.y-a.y,dd=Math.sqrt(ex*ex+ey*ey);if(dd<170&&dd>1){a.x+=ex/dd*dt*.012;a.y+=ey/dd*dt*.012}}
+    });
+    ctx.strokeStyle=accent;
+    for(i=0;i<nodes.length;i++){a=nodes[i];
+      for(j=i+1;j<nodes.length;j++){b=nodes[j];dx=a.x-b.x;dy=a.y-b.y;d=dx*dx+dy*dy;
+        if(d<LINK*LINK){ctx.globalAlpha=(1-Math.sqrt(d)/LINK)*.28;ctx.beginPath();ctx.moveTo(a.x,a.y);ctx.lineTo(b.x,b.y);ctx.stroke()}}
+      if(ptr.on){dx=a.x-ptr.x;dy=a.y-ptr.y;d=Math.sqrt(dx*dx+dy*dy);
+        if(d<170){ctx.globalAlpha=(1-d/170)*.7;ctx.beginPath();ctx.moveTo(a.x,a.y);ctx.lineTo(ptr.x,ptr.y);ctx.stroke()}}
+    }
+    ctx.fillStyle=accent;ctx.globalAlpha=.7;ctx.beginPath();
+    nodes.forEach(function(a){ctx.moveTo(a.x+a.r,a.y);ctx.arc(a.x,a.y,a.r,0,6.2832)});ctx.fill();
+    for(i=packets.length-1;i>=0;i--){var p=packets[i];p.t+=dt/650;if(p.t>=1){packets.splice(i,1);continue}
+      var px=p.a.x+(p.b.x-p.a.x)*p.t,py=p.a.y+(p.b.y-p.a.y)*p.t;
+      ctx.globalAlpha=.95;ctx.beginPath();ctx.arc(px,py,3.2,0,6.2832);ctx.fill();
+      ctx.globalAlpha=.2;ctx.beginPath();ctx.arc(px,py,8,0,6.2832);ctx.fill()}
+    ctx.globalAlpha=1;
+  }
+  function frame(ts){
+    requestAnimationFrame(frame);
+    var el=ts-last;if(el<28)return;last=ts;var dt=Math.min(el,50);
+    if(ts>spawnAt){sendPacket();spawnAt=ts+rnd(500,1100)}
+    draw(dt);
+  }
+  window.addEventListener("pointermove",function(e){ptr.x=e.clientX;ptr.y=e.clientY;ptr.on=true});
+  window.addEventListener("pointerdown",function(e){ptr.x=e.clientX;ptr.y=e.clientY;ptr.on=true});
+  window.addEventListener("pointerup",function(e){if(e.pointerType==="touch")ptr.on=false});
+  var rt;window.addEventListener("resize",function(){clearTimeout(rt);rt=setTimeout(resize,150)});
+
+  apply();show(location.hash);resize();
+  if(!reduce)requestAnimationFrame(function(ts){last=ts;frame(ts)});
+})();
+</script>
+</body>
+</html>
