@@ -476,5 +476,15 @@ dialog:not([open]){display:none}
   if(!reduce)requestAnimationFrame(function(ts){last=ts;frame(ts)});
 })();
 </script>
-<script data-goatcounter="https://abdulaziz-harbii.goatcounter.com/count" async src="count.js"></script>/body>
+<script>
+(function(){try{
+  if(localStorage.getItem('skipgc')==='t')return;
+  var q=['p='+encodeURIComponent(location.pathname||'/'),
+    't='+encodeURIComponent(document.title),
+    'r='+encodeURIComponent(document.referrer),
+    's='+screen.width+','+screen.height+','+(window.devicePixelRatio||1),
+    'rnd='+Math.random().toString(36).slice(2,7)];
+  new Image().src='https://abdulaziz-harbii.goatcounter.com/count?'+q.join('&');
+}catch(e){}})();
+</script>/body>
 </html>
